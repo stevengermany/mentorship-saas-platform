@@ -99,7 +99,7 @@ export async function Navbar() {
             )}
             {!user && (
               <NavigationMenuItem>
-                <Link href="https://github.com/matmanna/mini-mentor" legacyBehavior passHref>
+                <Link href="https://github.com/stevengermany/mentorship-saas-platform.git" legacyBehavior passHref>
                   <NavigationMenuLink className={navigationMenuTriggerStyle()}>
                     GitHub
                   </NavigationMenuLink>
@@ -171,7 +171,7 @@ export async function Navbar() {
               </SheetTrigger>
               <SheetTrigger asChild>
                 <Link
-                  href="https://github.com/matmanna/mini-mentor"
+                  href="https://github.com/stevengermany/mentorship-saas-platform.git"
                   className="text-sm font-medium underline-offset-4 hover:underline"
                   prefetch={false}
                 >

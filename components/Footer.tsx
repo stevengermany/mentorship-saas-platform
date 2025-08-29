@@ -13,7 +13,7 @@ const sections = [
 
   {
     title: 'Social',
-    links: [{ name: 'GitHub', href: 'https://github.com/matmanna/mini-mentor' }],
+    links: [{ name: 'GitHub', href: 'https://github.com/stevengermany/mentorship-saas-platform.git' }],
   },
 ];
 
