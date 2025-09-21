@@ -61,14 +61,12 @@ export default function ProfileSettings({ userId }: { userId: string }) {
   const { control, handleSubmit, reset } = form;
   const { fields, append, remove } = useFieldArray({ control, name: 'availability' });
 
-  // Get logged-in user id
   useEffect(() => {
     supabase.auth.getUser().then(({ data: { user } }) => {
       if (user) setCurrentUserId(user.id);
     });
   }, [supabase]);
 
-  // Fetch profile data
   useEffect(() => {
     const fetchProfile = async () => {
       const { data, error } = await supabase
